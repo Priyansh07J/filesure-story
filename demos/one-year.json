@@ -1,0 +1,26 @@
+{
+ "note": "Made-up test data.",
+ "company": "Navya Services Private Limited",
+ "filings": [
+  {
+   "id": "D141",
+   "form": "Incorporation",
+   "filed": "2024-06-01",
+   "financial_year": null,
+   "directors": [
+    "Neha Kapoor",
+    "Om Prakash"
+   ],
+   "capital_inr": 100000
+  },
+  {
+   "id": "D142",
+   "form": "Accounts",
+   "filed": "2025-10-28",
+   "financial_year": "2024-25",
+   "unit": "lakhs",
+   "revenue": 7.5,
+   "profit": -1.2
+  }
+ ]
+}

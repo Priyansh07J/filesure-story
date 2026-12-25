@@ -1,0 +1,137 @@
+{
+ "note": "Made-up test data.",
+ "company": "Neelkamal Foods Private Limited",
+ "filings": [
+  {
+   "id": "D101",
+   "form": "Incorporation",
+   "filed": "2018-04-02",
+   "financial_year": null,
+   "directors": [
+    "Ravi Menon",
+    "Sana Sheikh"
+   ],
+   "capital_inr": 500000
+  },
+  {
+   "id": "D102",
+   "form": "Accounts",
+   "filed": "2019-10-28",
+   "financial_year": "2018-19",
+   "unit": "lakhs",
+   "revenue": 62,
+   "profit": 3
+  },
+  {
+   "id": "D103",
+   "form": "Annual return",
+   "filed": "2019-11-20",
+   "financial_year": "2018-19",
+   "shareholders": 2
+  },
+  {
+   "id": "D104",
+   "form": "Accounts",
+   "filed": "2020-10-28",
+   "financial_year": "2019-20",
+   "unit": "lakhs",
+   "revenue": 95,
+   "profit": 7.5
+  },
+  {
+   "id": "D105",
+   "form": "Annual return",
+   "filed": "2020-11-20",
+   "financial_year": "2019-20",
+   "shareholders": 2
+  },
+  {
+   "id": "D106",
+   "form": "Accounts",
+   "filed": "2021-10-28",
+   "financial_year": "2020-21",
+   "unit": "lakhs",
+   "revenue": 140,
+   "profit": 12
+  },
+  {
+   "id": "D107",
+   "form": "Annual return",
+   "filed": "2021-11-20",
+   "financial_year": "2020-21",
+   "shareholders": 3
+  },
+  {
+   "id": "D108",
+   "form": "Accounts",
+   "filed": "2022-10-28",
+   "financial_year": "2021-22",
+   "unit": "lakhs",
+   "revenue": 210,
+   "profit": 21
+  },
+  {
+   "id": "D109",
+   "form": "Annual return",
+   "filed": "2022-11-20",
+   "financial_year": "2021-22",
+   "shareholders": 3
+  },
+  {
+   "id": "D110",
+   "form": "Accounts",
+   "filed": "2023-10-28",
+   "financial_year": "2022-23",
+   "unit": "lakhs",
+   "revenue": 305,
+   "profit": 34
+  },
+  {
+   "id": "D111",
+   "form": "Annual return",
+   "filed": "2023-11-20",
+   "financial_year": "2022-23",
+   "shareholders": 4
+  },
+  {
+   "id": "D112",
+   "form": "Accounts",
+   "filed": "2024-10-28",
+   "financial_year": "2023-24",
+   "unit": "lakhs",
+   "revenue": 430,
+   "profit": 52
+  },
+  {
+   "id": "D113",
+   "form": "Annual return",
+   "filed": "2024-11-20",
+   "financial_year": "2023-24",
+   "shareholders": 4
+  },
+  {
+   "id": "D114",
+   "form": "Share allotment",
+   "filed": "2021-06-10",
+   "financial_year": null,
+   "shares": 20000,
+   "raised_inr": 8000000
+  },
+  {
+   "id": "D115",
+   "form": "Loan registered",
+   "filed": "2020-05-15",
+   "financial_year": null,
+   "lender": "Example Bank",
+   "amount_inr": 5000000
+  },
+  {
+   "id": "D116",
+   "form": "Loan repaid",
+   "filed": "2023-03-20",
+   "financial_year": null,
+   "lender": "Example Bank",
+   "amount_inr": 5000000
+  }
+ ]
+}

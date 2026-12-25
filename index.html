@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Company story</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <span>Company story</span>
+    <div>
+      <select id="sample" aria-label="Choose an example company">
+        <option value="filings.json">Tarangini (sample)</option>
+        <option value="demos/steady-growth.json">Steady growth</option>
+        <option value="demos/falling-company.json">Falling company</option>
+        <option value="demos/messy-data.json">Messy data</option>
+        <option value="demos/one-year.json">Only one year</option>
+        <option value="demos/thirty-years.json">Thirty years</option>
+        <option value="demos/no-filings.json">No filings</option>
+        <option value="demos/broken-file.json">Broken file</option>
+      </select>
+      <label class="button">Open file<input type="file" id="file" accept=".json,application/json"></label>
+    </div>
+  </header>
+  <main>
+    <h1 id="company">Company story</h1>
+    <div id="message" role="status">Loading…</div>
+    <div id="story" hidden>
+      <p id="headline"></p>
+      <div id="figures"></div>
+
+      <nav aria-label="Jump to">
+        <a href="#money">Money</a><a href="#people">People and funding</a><a href="#years">Year by year</a><a href="#checks">Things to check</a>
+      </nav>
+
+      <div id="money">
+        <section><h2>Revenue</h2><p class="note">What the company sold each year</p><div class="chart" id="revenue"></div></section>
+        <div class="two">
+          <section><h2>Profit and loss</h2><p class="note">Red means a loss</p><div class="chart" id="profit"></div></section>
+          <section><h2>Profit margin</h2><p class="note">Profit kept from each ₹100</p><div class="chart" id="margin"></div></section>
+        </div>
+        <p class="note">L = lakh, Cr = crore. <span id="footnote">* Unit corrected by us, see “Things to check”.</span></p>
+        <details><summary>See all figures as a table</summary><div class="scroll"><table id="table"></table></div></details>
+      </div>
+
+      <div class="two" id="people">
+        <section><h2>Directors</h2><ul class="facts" id="directors"></ul></section>
+        <section><h2>Shares and loans</h2><ul class="facts" id="funding"></ul></section>
+      </div>
+
+      <section id="years">
+        <h2>Year by year</h2>
+        <ol id="timeline"></ol>
+      </section>
+
+      <section id="checks">
+        <h2>Things to check</h2>
+        <p class="note" id="count"></p>
+        <ul id="issues"></ul>
+      </section>
+    </div>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

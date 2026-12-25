@@ -1,0 +1,109 @@
+{
+ "note": "Made-up test data.",
+ "company": "Kaveri Textiles Private Limited",
+ "filings": [
+  {
+   "id": "D117",
+   "form": "Incorporation",
+   "filed": "2017-05-09",
+   "financial_year": null,
+   "directors": [
+    "Imran Ali",
+    "Latha Nair",
+    "Deepak Sen"
+   ],
+   "capital_inr": 1000000
+  },
+  {
+   "id": "D118",
+   "form": "Accounts",
+   "filed": "2018-10-28",
+   "financial_year": "2017-18",
+   "unit": "lakhs",
+   "revenue": 820,
+   "profit": 45
+  },
+  {
+   "id": "D119",
+   "form": "Accounts",
+   "filed": "2019-10-28",
+   "financial_year": "2018-19",
+   "unit": "lakhs",
+   "revenue": 790,
+   "profit": 30
+  },
+  {
+   "id": "D120",
+   "form": "Accounts",
+   "filed": "2020-10-28",
+   "financial_year": "2019-20",
+   "unit": "lakhs",
+   "revenue": 610,
+   "profit": -12
+  },
+  {
+   "id": "D121",
+   "form": "Accounts",
+   "filed": "2021-10-28",
+   "financial_year": "2020-21",
+   "unit": "lakhs",
+   "revenue": 350,
+   "profit": -88
+  },
+  {
+   "id": "D122",
+   "form": "Accounts",
+   "filed": "2022-10-28",
+   "financial_year": "2021-22",
+   "unit": "lakhs",
+   "revenue": 240,
+   "profit": -61
+  },
+  {
+   "id": "D123",
+   "form": "Accounts",
+   "filed": "2023-10-28",
+   "financial_year": "2022-23",
+   "unit": "lakhs",
+   "revenue": 180,
+   "profit": -40
+  },
+  {
+   "id": "D124",
+   "form": "Loan registered",
+   "filed": "2019-08-01",
+   "financial_year": null,
+   "lender": "Example Bank",
+   "amount_inr": 25000000
+  },
+  {
+   "id": "D125",
+   "form": "Loan registered",
+   "filed": "2021-02-11",
+   "financial_year": null,
+   "lender": "Demo Finance",
+   "amount_inr": 9000000
+  },
+  {
+   "id": "D126",
+   "form": "Director left",
+   "filed": "2021-07-30",
+   "financial_year": null,
+   "name": "Latha Nair"
+  },
+  {
+   "id": "D127",
+   "form": "Director left",
+   "filed": "2022-01-18",
+   "financial_year": null,
+   "name": "Deepak Sen"
+  },
+  {
+   "id": "D128",
+   "form": "Director joined",
+   "filed": "2022-02-01",
+   "financial_year": null,
+   "name": "Gopal Das"
+  }
+ ]
+}
