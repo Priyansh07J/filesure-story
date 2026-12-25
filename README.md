@@ -2,9 +2,6 @@
 
 Turns a company's filings (JSON) into a short, readable story.
 
-## Run
-    python -m http.server 8000
-Open http://localhost:8000
 
 ## Pipeline
 load → validate → normalise → detect → story → render
