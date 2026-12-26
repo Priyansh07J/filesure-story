@@ -19,6 +19,7 @@ function el(tag, className, ...children) {
 function show(text) {
   const result = load(text);
   $("#story").hidden = true;
+  $("#download").hidden = true;
   if (!result.ok) return fail(result.error);
 
   const { valid, rejected } = validate(result.filings);
@@ -27,6 +28,7 @@ function show(text) {
   const { records, accounts, issues } = detect(normalise(valid));
   $("#message").hidden = true;
   $("#story").hidden = false;
+  $("#download").hidden = false;
   $("#company").textContent = clip(result.company, 120);
   $("#headline").textContent = headline(accounts);
   renderFigures(accounts);
@@ -37,6 +39,7 @@ function show(text) {
 }
 
 function fail(error, rejected = []) {
+  $("#download").hidden = true;
   $("#company").textContent = "Company story";
   $("#message").hidden = false;
   $("#message").textContent = `${error} Try another file, or load the sample.`;
@@ -132,7 +135,7 @@ function renderIssues(issues, rejected) {
   $("#count").textContent = issues.length ? `${issues.length} things we noticed in the filings.` : "No problems found by our checks.";
   $("#issues").replaceChildren(...sorted.slice(0, 30).map((i) =>
     el("li", `issue ${i.level}`, el("span", "tag", LEVELS[i.level]), el("h3", "", i.title), el("p", "", i.found), el("p", "action", i.action))));
-  if (rejected.length) $("#issues").append(el("li", "issue check", el("h3", "", `${rejected.length} filings could not be read`), rejectedList(rejected)));
+  if (rejected.length) $("#issues").append(el("li", "issue check", el("h3", "", `${rejected.length} ${rejected.length === 1 ? "filing" : "filings"} could not be read`), rejectedList(rejected)));
 }
 
 function rejectedList(rejected) {
@@ -170,6 +173,19 @@ async function loadExample(path) {
 }
 
 $("#sample").addEventListener("change", (event) => loadExample(event.target.value));
+
+// The browser's print window can save the page as a PDF, so no library is needed.
+$("#download").addEventListener("click", () => window.print());
+
+// The report must be complete, so open the table before printing.
+let tableWasOpen = false;
+window.addEventListener("beforeprint", () => {
+  const table = $("details");
+  tableWasOpen = table.open;
+  table.open = true;
+  $("#printed").textContent = `Report created on ${date(new Date().toISOString())} from the filings file.`;
+});
+window.addEventListener("afterprint", () => { $("details").open = tableWasOpen; });
 
 let resizeTimer;
 window.addEventListener("resize", () => {

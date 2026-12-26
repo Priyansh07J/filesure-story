@@ -21,6 +21,7 @@
         <option value="demos/no-filings.json">No filings</option>
         <option value="demos/broken-file.json">Broken file</option>
       </select>
+      <button type="button" id="download" hidden>Download report</button>
       <label class="button">Open file<input type="file" id="file" accept=".json,application/json"></label>
     </div>
   </header>
@@ -29,6 +30,7 @@
     <div id="message" role="status">Loading…</div>
     <div id="story" hidden>
       <p id="headline"></p>
+      <p class="note print-only" id="printed"></p>
       <div id="figures"></div>
 
       <nav aria-label="Jump to">

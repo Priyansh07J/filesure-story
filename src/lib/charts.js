@@ -32,7 +32,7 @@ export function drawChart(box, rows, { kind, format, title }) {
   const slot = width / rows.length;
   const x = (i) => slot * i + slot / 2;
 
-  const chart = svg("svg", { width, height, role: "img", "aria-label": `${title}. The table below has every figure.` });
+  const chart = svg("svg", { width, height, viewBox: `0 0 ${width} ${height}`, role: "img", "aria-label": `${title}. The table below has every figure.` });
   chart.append(svg("line", { x1: 0, x2: width, y1: y(0), y2: y(0), class: "axis" }));
 
   let path = "";

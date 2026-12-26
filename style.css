@@ -73,3 +73,19 @@ section { scroll-margin-top: 12px; }
   section { padding: 16px 12px; }
   .chart text { font-size: 10px; }
 }
+
+.print-only { display: none; }
+@media print {
+  @page { margin: 12mm; }
+  body { background: #fff; font-size: 11pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .top, nav, summary { display: none; }
+  .print-only { display: block; }
+  main { max-width: none; padding: 0; }
+  .two { display: block; }
+  section { margin-top: 12px; }
+  .figure, .issue, .chart, .facts li, tr, #timeline > li { break-inside: avoid; }
+  h2, h3 { break-after: avoid; }
+  .chart, .scroll { overflow: visible; }
+  .chart svg { width: 100%; height: auto; max-height: 260px; }
+  #money section, .facts, details tr { break-inside: avoid; }
+}
